@@ -1,155 +1,127 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="loading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>游戏作品集 · Game Portfolio</title>
-<meta name="description" content="独立游戏与工具作品集：闹鬼公寓、魔咒学、恶魔的骰局、雾都商店、Banquet、地牢拾荒者、Hot100 刷题。提供 Windows 版下载。">
+<title>游戏作品集</title>
+<meta name="description" content="魔咒学、闹鬼公寓、恶魔的骰局、雾都商店、Banquet、地牢拾荒者、Hot 100。每部作品一页，附 Windows 版下载。">
+<meta property="og:title" content="游戏作品集">
+<meta property="og:description" content="魔咒学、闹鬼公寓、恶魔的骰局、雾都商店、Banquet、地牢拾荒者、Hot 100。每部作品一页，附 Windows 版下载。">
+<meta property="og:image" content="https://whitexxian.github.io/game-portfolio/assets/shots/inc-hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1250'/%3E%3Cpath d='M16 5l2.8 8.2L27 16l-8.2 2.8L16 27l-2.8-8.2L5 16l8.2-2.8z' fill='%23f4c452'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2353e0e8%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%238b6cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff6fae%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22url(%23g)%22%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/site.css?v=20261202c">
+<link rel="stylesheet" href="assets/theme.css?v=20261202c">
+<noscript><style>.curtain{display:none}</style></noscript>
 </head>
-<body>
-<div class="progress" aria-hidden="true"></div>
-<div class="cursor-glow" aria-hidden="true"></div>
-
+<body class="t-incantatio" data-scene="chant">
+<div class="bg t-incantatio on" data-t="incantatio"></div><div class="bg t-haunted" data-t="haunted"></div><div class="bg t-dice" data-t="dice"></div><div class="bg t-fogcity" data-t="fogcity"></div><div class="bg t-banquet" data-t="banquet"></div><div class="bg t-dungeon" data-t="dungeon"></div><div class="bg t-hot100" data-t="hot100"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="curtain" aria-hidden="true"><span class="curtain-t"></span><i></i></div>
+<div class="bar" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><b></b></div>
 <header class="nav">
-  <a class="brand" href="#top" aria-label="返回顶部">
-    <span class="brand-mark"></span><span>GAME&nbsp;WORKS</span>
-  </a>
-  <nav>
-    <a href="#featured">最新作品</a>
-    <a href="#works">全部作品</a>
-    <a href="#timeline">开发历程</a>
-    <a href="#download">下载说明</a>
-  </nav>
+  <a class="logo" href="index.html" data-accent="#f4c452"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z" fill="currentColor"/></svg><span>游戏作品集</span></a>
+  <nav><a href="index.html#works" data-accent="#f4c452">作品</a><a href="index.html#timeline" data-accent="#f4c452">历程</a><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">GitHub</a></nav>
 </header>
 
-<section class="hero" id="top">
-  <canvas id="sky" aria-hidden="true"></canvas>
-  <div class="hero-inner">
-    <div class="hero-text">
-      <p class="eyebrow reveal">INDIE GAME PORTFOLIO · 2026</p>
-      <h1 class="reveal">
-        <span class="line">用规则</span>
-        <span class="line">讲出<em class="grad">涌现</em>的故事</span>
-      </h1>
-      <p class="lead reveal">经营、解谜、肉鸽与动作探索——这里收录了我用 Godot 与 Python 制作的六款游戏和一个学习工具。所有作品都可直接下载游玩。</p>
-      <div class="hero-cta reveal">
-        <a class="btn primary magnetic" href="#works"><span>浏览作品</span></a>
-        <a class="btn ghost magnetic" href="#featured"><span>最新：闹鬼公寓</span></a>
-      </div>
-      <dl class="stats reveal">
-        <div><dt><span data-count="7">0</span></dt><dd>部作品</dd></div>
-        <div><dt><span data-count="6">0</span></dt><dd>款可玩游戏</dd></div>
-        <div><dt><span data-count="2">0</span></dt><dd>种技术栈</dd></div>
-        <div><dt><span data-count="60">0</span>+</dt><dd>天持续开发</dd></div>
-      </dl>
-    </div>
-    <div class="hero-stack" aria-hidden="true">
-      <figure class="card-float f1"><img src="assets/shots/haunted.jpg" alt=""></figure>
-      <figure class="card-float f2"><img src="assets/shots/fogcity.jpg" alt=""></figure>
-      <figure class="card-float f3"><img src="assets/shots/dice.jpg" alt=""></figure>
+<main id="top">
+<section class="hero">
+  <div class="hero-in">
+    <p class="kicker ld">最新作品<i></i>2026.12.02</p>
+    <h1 class="mega split">魔咒学</h1>
+    <p class="mega-en ld">Incantatio</p>
+    <div class="spell ld" aria-hidden="true"><span class="spell-la"></span><b></b><span class="spell-zh"></span></div>
+    <div class="cta ld">
+      <a class="btn solid mag" href="works/incantatio.html" data-accent="#f4c452" data-cursor="进入"><span>进入</span><em>→</em></a>
+      <a class="btn line mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/MoZhouXue-Win64-20261202.zip" download data-cursor="下载"><span>下载</span><em>249.7 MB</em></a>
     </div>
   </div>
-  <a class="scroll-hint" href="#featured" aria-label="向下滚动"><span></span></a>
+  <a class="frame-link" href="works/incantatio.html" data-accent="#f4c452" data-cursor="进入"><div class="frame ld" data-tilt><div class="frame-in"><img src="assets/shots/inc-hero.jpg" alt="魔咒学：暹罗猫学徒在旧水工库的主机房" fetchpriority="high"><i></i></div></div></a>
+  <a class="scroll ld" href="#works" aria-label="向下滚动"><i></i></a>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Godot 4.7</span><span>GDScript</span><span>Python</span><span>pygame-ce</span><span>系统驱动设计</span><span>涌现式玩法</span><span>程序化美术</span><span>像素美术</span><span>3D 物理骰子</span><span>背包构筑</span><span>经营模拟</span><span>魔法语言解析</span>
-    <span>Godot 4.7</span><span>GDScript</span><span>Python</span><span>pygame-ce</span><span>系统驱动设计</span><span>涌现式玩法</span><span>程序化美术</span><span>像素美术</span><span>3D 物理骰子</span><span>背包构筑</span><span>经营模拟</span><span>魔法语言解析</span>
+<section class="sec works" id="works">
+  <div class="rows">
+    <a class="row rv" href="works/incantatio.html" data-img="assets/shots/inc-hero.jpg" data-accent="#f4c452" data-theme="incantatio" data-scene="chant" data-cursor="查看" style="--c:#f4c452">
+      <span class="row-n">01</span>
+      <span class="row-t">魔咒学<em>Incantatio</em></span>
+      <span class="row-g">HD-2D 魔法冒险</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/inc-hero.jpg" alt="" loading="lazy">
+    </a>
+    <a class="row rv" href="works/haunted.html" data-img="assets/shots/haunted.jpg" data-accent="#6fe6e2" data-theme="haunted" data-scene="haunt" data-cursor="查看" style="--c:#6fe6e2">
+      <span class="row-n">02</span>
+      <span class="row-t">闹鬼公寓<em>Haunted Apartment</em></span>
+      <span class="row-g">公寓经营 · 系统涌现</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/haunted.jpg" alt="" loading="lazy">
+    </a>
+    <a class="row rv" href="works/dice.html" data-img="assets/shots/dice.jpg" data-accent="#ffc35c" data-theme="dice" data-scene="tavern" data-cursor="查看" style="--c:#ffc35c">
+      <span class="row-n">03</span>
+      <span class="row-t">恶魔的骰局<em>Devil's Dice</em></span>
+      <span class="row-g">骰子肉鸽 · Farkle</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/dice.jpg" alt="" loading="lazy">
+    </a>
+    <a class="row rv" href="works/fogcity.html" data-img="assets/shots/fogcity.jpg" data-accent="#e6bd72" data-theme="fogcity" data-scene="fog" data-cursor="查看" style="--c:#e6bd72">
+      <span class="row-n">04</span>
+      <span class="row-t">雾都商店<em>Fog City Store</em></span>
+      <span class="row-g">克苏鲁当铺经营</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/fogcity.jpg" alt="" loading="lazy">
+    </a>
+    <a class="row rv" href="works/banquet.html" data-img="assets/shots/banquet.jpg" data-accent="#ffb38a" data-theme="banquet" data-scene="gothic" data-cursor="查看" style="--c:#ffb38a">
+      <span class="row-n">05</span>
+      <span class="row-t">Banquet<em>余烬与盛宴</em></span>
+      <span class="row-g">哥特 · 克系动作探索</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/banquet.jpg" alt="" loading="lazy">
+    </a>
+    <a class="row rv" href="works/dungeon.html" data-img="assets/shots/dungeon.jpg" data-accent="#ffd27a" data-theme="dungeon" data-scene="daynight" data-cursor="查看" style="--c:#ffd27a">
+      <span class="row-n">06</span>
+      <span class="row-t">地牢拾荒者<em>Dungeon Scavenger</em></span>
+      <span class="row-g">背包构筑 · 生存肉鸽</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/dungeon.jpg" alt="" loading="lazy">
+    </a>
+    <a class="row rv" href="works/hot100.html" data-img="assets/shots/hot100.jpg" data-accent="#8fe3b0" data-theme="hot100" data-scene="matrix" data-cursor="查看" style="--c:#8fe3b0">
+      <span class="row-n">07</span>
+      <span class="row-t">Hot 100<em>刷题工具</em></span>
+      <span class="row-g">学习工具 · 桌面应用</span>
+      <span class="row-a" aria-hidden="true">↗</span>
+      <img class="row-thumb" src="assets/shots/hot100.jpg" alt="" loading="lazy">
+    </a>
   </div>
-</div>
-
-<section class="section" id="featured">
-  <div class="section-head reveal">
-    <p class="eyebrow">FEATURED · 最新作品</p>
-    <h2>闹鬼公寓 <small>Haunted Apartment</small></h2>
-  </div>
-  <article class="featured reveal" data-id="haunted">
-    <div class="featured-media tilt">
-      <img src="assets/shots/haunted.jpg" alt="闹鬼公寓游戏画面：像素风公寓剖面，幽灵与住客分布在各房间，右侧为房间属性面板" loading="lazy">
-      <span class="shine"></span>
-    </div>
-    <div class="featured-body">
-      <div class="tags"><span>Godot 4.7</span><span>经营模拟</span><span>系统涌现</span></div>
-      <p>经营一栋闹鬼的旧公寓。幽灵改变房间的<b>时间、重力、复制、折叠、光、声音与温度</b>，这些属性沿着房间连接传播、相互作用。没有任何“组合配方”——所有连锁反应都来自同一套环境规则。</p>
-      <ul class="points">
-        <li>七种属性共用一套传播与实体规则，组合结果自然涌现</li>
-        <li>复制会生成拥有身份、位置与行为的独立物品、住客和鬼魂</li>
-        <li>后台线程持续预测布局后果，放置前即可预览</li>
-        <li>手工定义像素资产，整数倍缩放与像素对齐</li>
-      </ul>
-      <div class="dl-row">
-        <a class="btn primary magnetic" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/HauntedApartment-Win64-20261127.zip" data-file="HauntedApartment-Win64-20261127.zip" download><span>下载 Windows 版</span></a>
-        <span class="meta">2026-11-27 · 36.4 MB · zip</span>
-      </div>
-    </div>
-  </article>
+  <div class="peek" aria-hidden="true"><img alt=""></div>
 </section>
 
-<section class="section" id="works">
-  <div class="section-head reveal">
-    <p class="eyebrow">WORKS · 全部作品</p>
-    <h2>作品一览</h2>
+<section class="sec creed" id="creed">
+  <p class="scrub">少量规则，生长出无数结果。</p>
+  <div class="creed-grid">
+    <article class="spot rv"><span>01</span><b>规则先于内容</b></article>
+    <article class="spot rv"><span>02</span><b>涌现要读得懂</b></article>
+    <article class="spot rv"><span>03</span><b>手里要有实物</b></article>
   </div>
-  <div class="filters reveal" role="tablist" aria-label="筛选作品">
-    <button class="chip active" data-filter="all">全部</button>
-    <button class="chip" data-filter="godot">Godot</button>
-    <button class="chip" data-filter="python">Python</button>
-    <button class="chip" data-filter="game">游戏</button>
-    <button class="chip" data-filter="tool">工具</button>
-  </div>
-  <div class="grid" id="grid"></div>
 </section>
 
-<section class="section" id="timeline">
-  <div class="section-head reveal">
-    <p class="eyebrow">TIMELINE · 开发历程</p>
-    <h2>两个多月，七个项目</h2>
-  </div>
-  <ol class="timeline" id="tl"></ol>
+<section class="sec tl" id="timeline">
+  <ol class="tl-row">
+    <li class="rv" style="--c:#8fe3b0"><a href="works/hot100.html" data-accent="#8fe3b0" data-theme="hot100" data-scene="matrix" data-cursor="查看"><time>09</time><i></i><strong>Hot 100</strong></a></li>
+    <li class="rv" style="--c:#ffd27a"><a href="works/dungeon.html" data-accent="#ffd27a" data-theme="dungeon" data-scene="daynight" data-cursor="查看"><time>10 — 11.10</time><i></i><strong>地牢拾荒者</strong></a></li>
+    <li class="rv" style="--c:#e6bd72"><a href="works/fogcity.html" data-accent="#e6bd72" data-theme="fogcity" data-scene="fog" data-cursor="查看"><time>11.10 — 11.18</time><i></i><strong>雾都商店</strong></a></li>
+    <li class="rv" style="--c:#ffb38a"><a href="works/banquet.html" data-accent="#ffb38a" data-theme="banquet" data-scene="gothic" data-cursor="查看"><time>11.16 — 11.17</time><i></i><strong>Banquet</strong></a></li>
+    <li class="rv" style="--c:#ffc35c"><a href="works/dice.html" data-accent="#ffc35c" data-theme="dice" data-scene="tavern" data-cursor="查看"><time>11.20</time><i></i><strong>恶魔的骰局</strong></a></li>
+    <li class="rv" style="--c:#6fe6e2"><a href="works/haunted.html" data-accent="#6fe6e2" data-theme="haunted" data-scene="haunt" data-cursor="查看"><time>11.27</time><i></i><strong>闹鬼公寓</strong></a></li>
+    <li class="rv" style="--c:#f4c452"><a href="works/incantatio.html" data-accent="#f4c452" data-theme="incantatio" data-scene="chant" data-cursor="查看"><time>11.23 — 12.02</time><i></i><strong>魔咒学</strong></a></li>
+  </ol>
 </section>
-
-<section class="section" id="download">
-  <div class="section-head reveal">
-    <p class="eyebrow">HOW TO PLAY · 下载说明</p>
-    <h2>下载后三步开玩</h2>
-  </div>
-  <div class="steps">
-    <div class="step reveal"><b>01</b><h3>下载压缩包</h3><p>点击作品卡片上的下载按钮，得到一个 zip 文件。</p></div>
-    <div class="step reveal"><b>02</b><h3>完整解压</h3><p>解压到任意可写文件夹，保持 exe 与同目录文件（.pck / _internal）在一起。</p></div>
-    <div class="step reveal"><b>03</b><h3>双击运行</h3><p>无需安装。若 SmartScreen 拦截，选择“更多信息 → 仍要运行”。</p></div>
-  </div>
-  <p class="note reveal">运行环境：Windows 10/11 64 位；Godot 作品需要支持 OpenGL 3.3 的显卡，《恶魔的骰局》使用 Vulkan 渲染。</p>
-</section>
-
-<footer class="footer">
-  <p>© 2026 Game Works · 使用 Godot 4.7 与 Python 制作</p>
-  <a href="#top" class="to-top">回到顶部 ↑</a>
+</main>
+<footer class="foot">
+  <div class="foot-links rv"><a href="works/incantatio.html" data-accent="#f4c452">魔咒学</a><a href="works/haunted.html" data-accent="#6fe6e2">闹鬼公寓</a><a href="works/dice.html" data-accent="#ffc35c">恶魔的骰局</a><a href="works/fogcity.html" data-accent="#e6bd72">雾都商店</a><a href="works/banquet.html" data-accent="#ffb38a">Banquet</a><a href="works/dungeon.html" data-accent="#ffd27a">地牢拾荒者</a><a href="works/hot100.html" data-accent="#8fe3b0">Hot 100</a></div>
+  <div class="foot-bot"><span>© 2026</span><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">github.com/whitexxian</a><a href="#top" class="totop">↑</a></div>
 </footer>
-
-<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="m-title">
-  <div class="modal-backdrop" data-close></div>
-  <div class="modal-panel">
-    <button class="modal-close" data-close aria-label="关闭">×</button>
-    <div class="modal-media"><img id="m-img" alt=""></div>
-    <div class="modal-body">
-      <div class="tags" id="m-tags"></div>
-      <h3 id="m-title"></h3>
-      <p class="m-sub" id="m-sub"></p>
-      <p id="m-desc"></p>
-      <ul class="points" id="m-points"></ul>
-      <div class="dl-row">
-        <a class="btn primary" id="m-dl" download><span>下载 Windows 版</span></a>
-        <a class="btn ghost" id="m-src" target="_blank" rel="noopener"><span>查看源码</span></a>
-        <span class="meta" id="m-meta"></span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script src="assets/main.js"></script>
+<script src="assets/site.js?v=20261202c"></script>
+<script src="assets/scene.js?v=20261202c"></script>
 </body>
 </html>

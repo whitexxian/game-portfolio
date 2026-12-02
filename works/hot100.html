@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hot 100 · 刷题工具</title>
+<meta name="description" content="离线刷完热题 100。学习工具 · 桌面应用，Windows 版下载。">
+<meta property="og:title" content="Hot 100 · 刷题工具">
+<meta property="og:description" content="离线刷完热题 100。学习工具 · 桌面应用，Windows 版下载。">
+<meta property="og:image" content="https://whitexxian.github.io/game-portfolio/assets/shots/hot100.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1250'/%3E%3Cpath d='M16 5l2.8 8.2L27 16l-8.2 2.8L16 27l-2.8-8.2L5 16l8.2-2.8z' fill='%23f4c452'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../assets/site.css?v=20261202c">
+<link rel="stylesheet" href="../assets/theme.css?v=20261202c">
+<noscript><style>.curtain{display:none}</style></noscript>
+</head>
+<body class="t-hot100" data-scene="matrix">
+<div class="bg t-hot100 on" data-t="hot100"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="curtain" aria-hidden="true"><span class="curtain-t"></span><i></i></div>
+<div class="bar" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><b></b></div>
+<header class="nav">
+  <a class="logo" href="../index.html" data-accent="#f4c452"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z" fill="currentColor"/></svg><span>游戏作品集</span></a>
+  <nav><a href="../index.html#works" data-accent="#f4c452">作品</a><a href="../index.html#timeline" data-accent="#f4c452">历程</a><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">GitHub</a></nav>
+</header>
+
+<main id="top" class="wp">
+<section class="whero">
+  <div class="whero-in">
+    <a class="back ld" href="../index.html#works" data-accent="#f4c452" data-cursor="返回">←</a>
+    <p class="kicker ld">07 / 07<i></i>学习工具 · 桌面应用</p>
+    <h1 class="mega split sm">Hot 100</h1>
+    <p class="mega-en ld">刷题工具</p>
+    <p class="tagline ld">离线刷完热题 100</p>
+    <div class="cta ld"><a class="btn solid mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/Hot100Practice-Win64.zip" download data-cursor="下载"><span>下载</span><em>42.6 MB</em></a><a class="btn line mag" href="https://github.com/whitexxian/hot100-practice" target="_blank" rel="noopener" data-cursor="源码"><span>源码</span><em>↗</em></a></div>
+  </div>
+  <div class="frame ld" data-tilt><div class="frame-in"><img src="../assets/shots/hot100.jpg" alt="Hot 100 游戏画面" fetchpriority="high"><i></i></div></div>
+  <dl class="meta ld"><div><dt>版本</dt><dd>桌面版</dd></div><div><dt>日期</dt><dd>2026.09.29</dd></div><div><dt>技术</dt><dd>Python</dd></div><div><dt>体积</dt><dd>42.6 MB</dd></div></dl>
+</section>
+
+<section class="sec nums">
+  <div class="stats"><div class="rv"><b><span data-count="100">0</span></b><span>道题</span></div><div class="rv"><b><span data-count="24">0</span></b><span>座奖杯</span></div><div class="rv"><b><span data-count="5">0</span> 秒</b><span>执行时限</span></div><div class="rv"><b><span data-count="3">0</span></b><span>栏布局</span></div></div>
+</section>
+
+<section class="sec sp">
+  <div class="ide rv" data-ide>
+    <div class="ide-bar"><i></i><i></i><i></i><span>two_sum.py</span><b>AC</b></div>
+    <pre class="ide-code"><code><span><em class="k">def</em> <em class="f">two_sum</em>(nums, target):</span>
+<span>    seen = {}</span>
+<span>    <em class="k">for</em> i, x <em class="k">in</em> <em class="f">enumerate</em>(nums):</span>
+<span>        <em class="k">if</em> target - x <em class="k">in</em> seen:</span>
+<span>            <em class="k">return</em> [seen[target - x], i]</span>
+<span>        seen[x] = i</span></code></pre>
+    <div class="ide-cases"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="trophy"><article class="rv" style="--c:#d99a68;--d:0s"><i><svg viewBox="0 0 64 64"><path d="M20 10h24v14a12 12 0 0 1-24 0zM20 14h-8v4a8 8 0 0 0 8 8M44 14h8v4a8 8 0 0 1-8 8M32 36v10M22 54h20M26 46h12v8H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>铜</b></article><article class="rv" style="--c:#d5dde8;--d:0.08s"><i><svg viewBox="0 0 64 64"><path d="M20 10h24v14a12 12 0 0 1-24 0zM20 14h-8v4a8 8 0 0 0 8 8M44 14h8v4a8 8 0 0 1-8 8M32 36v10M22 54h20M26 46h12v8H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>银</b></article><article class="rv" style="--c:#f6cf58;--d:0.16s"><i><svg viewBox="0 0 64 64"><path d="M20 10h24v14a12 12 0 0 1-24 0zM20 14h-8v4a8 8 0 0 0 8 8M44 14h8v4a8 8 0 0 1-8 8M32 36v10M22 54h20M26 46h12v8H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>金</b></article><article class="rv" style="--c:#c8eeff;--d:0.24s"><i><svg viewBox="0 0 64 64"><path d="M20 10h24v14a12 12 0 0 1-24 0zM20 14h-8v4a8 8 0 0 0 8 8M44 14h8v4a8 8 0 0 1-8 8M32 36v10M22 54h20M26 46h12v8H26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>白金</b></article></div>
+</section>
+
+<section class="sec">
+  <div class="feat">
+    <article class="spot rv" style="--d:0s"><span>01</span><b>一键判定</b><p>AC 或 WA</p></article>
+    <article class="spot rv" style="--d:0.07s"><span>02</span><b>为代码让路</b><p>三栏可调</p></article>
+    <article class="spot rv" style="--d:0.14s"><span>03</span><b>每日计划</b><p>题量 · 专题 · 难度</p></article>
+    <article class="spot rv" style="--d:0.21000000000000002s"><span>04</span><b>奖杯</b><p>铜 · 银 · 金 · 白金</p></article>
+  </div>
+</section>
+
+<section class="sec think">
+  <header class="sec-h rv"><h2>开发思路</h2></header>
+  <div class="think-body">
+    <article class="chap" style="--i:0">
+      <header><span class="chap-n">01</span><h3>离线优先</h3></header>
+      <blockquote>打开窗口，就只剩题目。</blockquote>
+      <p>题目、草稿、笔记、进度全在本机。</p>
+    </article>
+    <article class="chap" style="--i:1">
+      <header><span class="chap-n">02</span><h3>判定立刻发生</h3></header>
+      <blockquote>反馈越快，越愿意再试一次。</blockquote>
+      <p>内置用例，限时 5 秒。</p>
+    </article>
+    <article class="chap" style="--i:2">
+      <header><span class="chap-n">03</span><h3>把坚持做成收藏</h3></header>
+      <blockquote>里程碑要看得见、拿得到。</blockquote>
+      <p>24 座奖杯，四个等级。</p>
+    </article>
+    <article class="chap" style="--i:3">
+      <header><span class="chap-n">04</span><h3>每一栏都有分工</h3></header>
+      <blockquote>视线不离开窗口。</blockquote>
+      <p>题单 · 题干 · 代码</p>
+    </article>
+  </div>
+</section>
+
+
+
+<section class="sec play">
+  <div class="keys rv"><div><kbd>运行并判定</kbd><span>检查代码</span></div><div><kbd>Tab</kbd><span>四空格缩进</span></div><div><kbd>拖拽分栏</kbd><span>调整宽度</span></div></div>
+  <div class="get rv"><a class="btn solid mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/Hot100Practice-Win64.zip" download data-cursor="下载"><span>下载</span><em>42.6 MB</em></a><p class="req">Windows 10 / 11 · 解压即玩</p></div>
+</section>
+
+<a class="next t-incantatio" href="incantatio.html" data-accent="#f4c452" data-cursor="下一部" style="--c:#f4c452">
+  <img src="../assets/shots/inc-hero.jpg" alt="" loading="lazy">
+  <span>下一部</span>
+  <strong>魔咒学<em>Incantatio</em></strong>
+</a>
+</main>
+<div class="lb" aria-hidden="true"><button type="button" class="lb-x" aria-label="关闭">×</button><button type="button" class="lb-p" aria-label="上一张">←</button><img alt=""><button type="button" class="lb-n" aria-label="下一张">→</button><p></p></div>
+<footer class="foot">
+  <div class="foot-links rv"><a href="../works/incantatio.html" data-accent="#f4c452">魔咒学</a><a href="../works/haunted.html" data-accent="#6fe6e2">闹鬼公寓</a><a href="../works/dice.html" data-accent="#ffc35c">恶魔的骰局</a><a href="../works/fogcity.html" data-accent="#e6bd72">雾都商店</a><a href="../works/banquet.html" data-accent="#ffb38a">Banquet</a><a href="../works/dungeon.html" data-accent="#ffd27a">地牢拾荒者</a><a href="../works/hot100.html" data-accent="#8fe3b0">Hot 100</a></div>
+  <div class="foot-bot"><span>© 2026</span><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">github.com/whitexxian</a><a href="#top" class="totop">↑</a></div>
+</footer>
+<script src="../assets/site.js?v=20261202c"></script>
+<script src="../assets/scene.js?v=20261202c"></script>
+</body>
+</html>

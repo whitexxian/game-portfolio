@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雾都商店 · Fog City Store</title>
+<meta name="description" content="潮湿渔村里的一间当铺。克苏鲁当铺经营，Windows 版下载。">
+<meta property="og:title" content="雾都商店 · Fog City Store">
+<meta property="og:description" content="潮湿渔村里的一间当铺。克苏鲁当铺经营，Windows 版下载。">
+<meta property="og:image" content="https://whitexxian.github.io/game-portfolio/assets/shots/fogcity.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1250'/%3E%3Cpath d='M16 5l2.8 8.2L27 16l-8.2 2.8L16 27l-2.8-8.2L5 16l8.2-2.8z' fill='%23f4c452'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../assets/site.css?v=20261202c">
+<link rel="stylesheet" href="../assets/theme.css?v=20261202c">
+<noscript><style>.curtain{display:none}</style></noscript>
+</head>
+<body class="t-fogcity" data-scene="fog">
+<div class="bg t-fogcity on" data-t="fogcity"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="curtain" aria-hidden="true"><span class="curtain-t"></span><i></i></div>
+<div class="bar" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><b></b></div>
+<header class="nav">
+  <a class="logo" href="../index.html" data-accent="#f4c452"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z" fill="currentColor"/></svg><span>游戏作品集</span></a>
+  <nav><a href="../index.html#works" data-accent="#f4c452">作品</a><a href="../index.html#timeline" data-accent="#f4c452">历程</a><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">GitHub</a></nav>
+</header>
+
+<main id="top" class="wp">
+<section class="whero">
+  <div class="whero-in">
+    <a class="back ld" href="../index.html#works" data-accent="#f4c452" data-cursor="返回">←</a>
+    <p class="kicker ld">04 / 07<i></i>克苏鲁当铺经营</p>
+    <h1 class="mega split">雾都商店</h1>
+    <p class="mega-en ld">Fog City Store</p>
+    <p class="tagline ld">潮湿渔村里的一间当铺</p>
+    <div class="cta ld"><a class="btn solid mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/FogCityStore-0.10.0-Win64.zip" download data-cursor="下载"><span>下载</span><em>71.7 MB</em></a><a class="btn line mag" href="https://github.com/whitexxian/fog-city-store" target="_blank" rel="noopener" data-cursor="源码"><span>源码</span><em>↗</em></a></div>
+  </div>
+  <div class="frame ld" data-tilt><div class="frame-in"><img src="../assets/shots/fogcity.jpg" alt="雾都商店 游戏画面" fetchpriority="high"><i></i></div></div>
+  <dl class="meta ld"><div><dt>版本</dt><dd>v0.10.0</dd></div><div><dt>日期</dt><dd>2026.11.18</dd></div><div><dt>技术</dt><dd>Python · pygame-ce</dd></div><div><dt>体积</dt><dd>71.7 MB</dd></div></dl>
+</section>
+
+<section class="sec nums">
+  <div class="stats"><div class="rv"><b><span data-count="311">0</span></b><span>件物品</span></div><div class="rv"><b><span data-count="54">0</span></b><span>位人物</span></div><div class="rv"><b><span data-count="8">0</span></b><span>处夜间地点</span></div><div class="rv"><b><span data-count="7">0</span></b><span>条结局</span></div></div>
+</section>
+
+<section class="sec sp">
+  <div class="lens rv" data-lens="2.4" data-cursor=""><img src="../assets/shots/fogcity.jpg" alt="雾都商店柜台全景" loading="lazy"><div class="lens-glass"></div></div>
+</section>
+
+<section class="sec">
+  <div class="feat">
+    <article class="spot rv" style="--d:0s"><span>01</span><b>一切是实物</b><p>纸张也占格</p></article>
+    <article class="spot rv" style="--d:0.07s"><span>02</span><b>放大镜鉴别</b><p>观察 · 对照 · 对质</p></article>
+    <article class="spot rv" style="--d:0.14s"><span>03</span><b>作坊</b><p>16 类设备 · 40 配方</p></article>
+    <article class="spot rv" style="--d:0.21000000000000002s"><span>04</span><b>夜晚的渔村</b><p>外出 · 走访 · 结局</p></article>
+  </div>
+</section>
+
+<section class="sec think">
+  <header class="sec-h rv"><h2>开发思路</h2></header>
+  <div class="think-body">
+    <article class="chap" style="--i:0">
+      <header><span class="chap-n">01</span><h3>界面就是店铺</h3></header>
+      <blockquote>玩家整理的是一间店。</blockquote>
+      <p>日历、电话、炉子、账本都是场景里的入口。</p>
+    </article>
+    <article class="chap" style="--i:1">
+      <header><span class="chap-n">02</span><h3>鉴别依靠观察</h3></header>
+      <blockquote>判断必须有依据。</blockquote>
+      <p>放大镜 → 手册 → 勾选 → 对质。</p>
+    </article>
+    <article class="chap" style="--i:2">
+      <header><span class="chap-n">03</span><h3>三百件货，一种画风</h3></header>
+      <blockquote>一致性本身就是品质。</blockquote>
+      <p>像素粒度 · 平视目光 · 黄铜与灰绿</p>
+    </article>
+    <article class="chap" style="--i:3">
+      <header><span class="chap-n">04</span><h3>审查驱动迭代</h3></header>
+      <blockquote>先写下差距，再动手。</blockquote>
+      <p>差距审查 → 改进方案 → 实现复核</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec gal">
+  <div class="gal-track" data-drag data-cursor="拖动">
+    <figure class="rv"><img src="../assets/shots/fogcity.jpg" alt="雾都商店 · 柜台" loading="lazy" draggable="false"><figcaption>柜台</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/fog-2.jpg" alt="雾都商店 · 作坊" loading="lazy" draggable="false"><figcaption>作坊</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/fog-3.jpg" alt="雾都商店 · 旧港码头" loading="lazy" draggable="false"><figcaption>旧港码头</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/fog-4.jpg" alt="雾都商店 · 灵视" loading="lazy" draggable="false"><figcaption>灵视</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/fog-5.jpg" alt="雾都商店 · 旧镜" loading="lazy" draggable="false"><figcaption>旧镜</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec play">
+  <div class="keys rv"><div><kbd>拖动</kbd><span>移动物品</span></div><div><kbd>Q E F</kbd><span>旋转 · 翻面</span></div><div><kbd>双击</kbd><span>查看 / 交易</span></div><div><kbd>H V</kbd><span>说明 · 手记</span></div><div><kbd>F5 F9</kbd><span>存 · 读</span></div></div>
+  <div class="get rv"><a class="btn solid mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/FogCityStore-0.10.0-Win64.zip" download data-cursor="下载"><span>下载</span><em>71.7 MB</em></a><p class="req">Windows 10 / 11 · 解压即玩</p></div>
+</section>
+
+<a class="next t-banquet" href="banquet.html" data-accent="#ffb38a" data-cursor="下一部" style="--c:#ffb38a">
+  <img src="../assets/shots/banquet.jpg" alt="" loading="lazy">
+  <span>下一部</span>
+  <strong>Banquet<em>余烬与盛宴</em></strong>
+</a>
+</main>
+<div class="lb" aria-hidden="true"><button type="button" class="lb-x" aria-label="关闭">×</button><button type="button" class="lb-p" aria-label="上一张">←</button><img alt=""><button type="button" class="lb-n" aria-label="下一张">→</button><p></p></div>
+<footer class="foot">
+  <div class="foot-links rv"><a href="../works/incantatio.html" data-accent="#f4c452">魔咒学</a><a href="../works/haunted.html" data-accent="#6fe6e2">闹鬼公寓</a><a href="../works/dice.html" data-accent="#ffc35c">恶魔的骰局</a><a href="../works/fogcity.html" data-accent="#e6bd72">雾都商店</a><a href="../works/banquet.html" data-accent="#ffb38a">Banquet</a><a href="../works/dungeon.html" data-accent="#ffd27a">地牢拾荒者</a><a href="../works/hot100.html" data-accent="#8fe3b0">Hot 100</a></div>
+  <div class="foot-bot"><span>© 2026</span><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">github.com/whitexxian</a><a href="#top" class="totop">↑</a></div>
+</footer>
+<script src="../assets/site.js?v=20261202c"></script>
+<script src="../assets/scene.js?v=20261202c"></script>
+</body>
+</html>

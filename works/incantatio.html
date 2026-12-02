@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔咒学 · Incantatio</title>
+<meta name="description" content="用一门学得会的语言施法。HD-2D 魔法冒险，Windows 版下载。">
+<meta property="og:title" content="魔咒学 · Incantatio">
+<meta property="og:description" content="用一门学得会的语言施法。HD-2D 魔法冒险，Windows 版下载。">
+<meta property="og:image" content="https://whitexxian.github.io/game-portfolio/assets/shots/inc-hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1250'/%3E%3Cpath d='M16 5l2.8 8.2L27 16l-8.2 2.8L16 27l-2.8-8.2L5 16l8.2-2.8z' fill='%23f4c452'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../assets/site.css?v=20261202c">
+<link rel="stylesheet" href="../assets/theme.css?v=20261202c">
+<noscript><style>.curtain{display:none}</style></noscript>
+</head>
+<body class="t-incantatio" data-scene="chant">
+<div class="bg t-incantatio on" data-t="incantatio"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="curtain" aria-hidden="true"><span class="curtain-t"></span><i></i></div>
+<div class="bar" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><b></b></div>
+<header class="nav">
+  <a class="logo" href="../index.html" data-accent="#f4c452"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z" fill="currentColor"/></svg><span>游戏作品集</span></a>
+  <nav><a href="../index.html#works" data-accent="#f4c452">作品</a><a href="../index.html#timeline" data-accent="#f4c452">历程</a><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">GitHub</a></nav>
+</header>
+
+<main id="top" class="wp">
+<section class="whero">
+  <div class="whero-in">
+    <a class="back ld" href="../index.html#works" data-accent="#f4c452" data-cursor="返回">←</a>
+    <p class="kicker ld">01 / 07<i></i>HD-2D 魔法冒险</p>
+    <h1 class="mega split">魔咒学</h1>
+    <p class="mega-en ld">Incantatio</p>
+    <p class="tagline ld">用一门学得会的语言施法</p>
+    <div class="cta ld"><a class="btn solid mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/MoZhouXue-Win64-20261202.zip" download data-cursor="下载"><span>下载</span><em>249.7 MB</em></a><a class="btn line mag" href="https://github.com/whitexxian/incantatio" target="_blank" rel="noopener" data-cursor="源码"><span>源码</span><em>↗</em></a></div>
+  </div>
+  <div class="frame ld" data-tilt><div class="frame-in"><img src="../assets/shots/inc-hero.jpg" alt="魔咒学 游戏画面" fetchpriority="high"><i></i></div></div>
+  <dl class="meta ld"><div><dt>版本</dt><dd>学院版 · 测试构建</dd></div><div><dt>日期</dt><dd>2026.12.02</dd></div><div><dt>技术</dt><dd>Godot 4.7</dd></div><div><dt>体积</dt><dd>249.7 MB</dd></div></dl>
+</section>
+
+<section class="sec nums">
+  <div class="stats"><div class="rv"><b><span data-count="37">0</span></b><span>个词</span></div><div class="rv"><b><span data-count="12">0</span></b><span>节课</span></div><div class="rv"><b><span data-count="3">0</span></b><span>场决斗</span></div><div class="rv"><b><span data-count="8">0</span></b><span>间水工库房间</span></div></div>
+</section>
+
+<section class="sec sp">
+  <div class="stage rv" data-stage>
+    <div class="stage-view"><div class="st-obj"></div><div class="st-ground"></div></div>
+    <div class="stage-say">
+      <p class="st-line" data-k="iron" data-zh="把书变成铁"><span data-r="动词">muta</span> <span data-r="目标">liber</span> <span>in</span> <span data-r="结果">ferrum</span></p>
+      <p class="st-line" data-k="lift" data-zh="让箱子悬浮" hidden><span data-r="动词">leva</span> <span data-r="目标">arca</span></p>
+      <p class="st-line" data-k="ice" data-zh="把水冻成冰" hidden><span data-r="动词">muta</span> <span data-r="目标">aqua</span> <span>in</span> <span data-r="结果">gelidus</span></p>
+      <p class="st-line" data-k="fire" data-zh="点燃箱子" hidden><span data-r="动词">muta</span> <span data-r="目标">arca</span> <span>in</span> <span data-r="结果">ardens</span></p>
+      <p class="st-zh"></p>
+      <div class="st-tabs"><button type="button" aria-label="把书变成铁" class="on"></button><button type="button" aria-label="让箱子悬浮"></button><button type="button" aria-label="把水冻成冰"></button><button type="button" aria-label="点燃箱子"></button></div>
+    </div>
+  </div>
+  <div class="lex rv">
+    <div class="lex-g" style="--c:#ff8176"><h3>动词</h3><div><button type="button" data-zh="悬浮"><span>leva</span></button><button type="button" data-zh="牵引"><span>trahe</span></button><button type="button" data-zh="猛掷"><span>iace</span></button><button type="button" data-zh="变化"><span>muta</span></button><button type="button" data-zh="创造"><span>crea</span></button><button type="button" data-zh="解咒"><span>solve</span></button></div></div>
+    <div class="lex-g" style="--c:#74ecc9"><h3>形体</h3><div><button type="button" data-zh="物"><span>res</span></button><button type="button" data-zh="书"><span>liber</span></button><button type="button" data-zh="箱"><span>arca</span></button><button type="button" data-zh="球"><span>sphaera</span></button><button type="button" data-zh="灯"><span>lucerna</span></button><button type="button" data-zh="方块"><span>cubus</span></button><button type="button" data-zh="水轮"><span>rota</span></button><button type="button" data-zh="绳"><span>funis</span></button></div></div>
+    <div class="lex-g" style="--c:#ffb066"><h3>材质</h3><div><button type="button" data-zh="纸"><span>charta</span></button><button type="button" data-zh="木"><span>lignum</span></button><button type="button" data-zh="冰"><span>glacies</span></button><button type="button" data-zh="石"><span>lapis</span></button><button type="button" data-zh="水"><span>aqua</span></button><button type="button" data-zh="铁"><span>ferrum</span></button></div></div>
+    <div class="lex-g" style="--c:#d3a8ff"><h3>性质</h3><div><button type="button" data-zh="燃烧"><span>ardens</span></button><button type="button" data-zh="冻结"><span>gelidus</span></button><button type="button" data-zh="磁性"><span>magnes</span></button><button type="button" data-zh="沉重"><span>gravis</span></button><button type="button" data-zh="轻盈"><span>levis</span></button><button type="button" data-zh="流动"><span>fluens</span></button></div></div>
+    <div class="lex-g" style="--c:#ffe07a"><h3>代词</h3><div><button type="button" data-zh="我"><span>ego</span></button><button type="button" data-zh="对手"><span>hostis</span></button><button type="button" data-zh="此处"><span>hic</span></button></div></div>
+    <div class="lex-g" style="--c:#c3cce6"><h3>功能词</h3><div><button type="button" data-zh="所有"><span>omnis</span></button><button type="button" data-zh="非"><span>non</span></button><button type="button" data-zh="和"><span>et</span></button><button type="button" data-zh="靠近"><span>prope</span></button><button type="button" data-zh="成为"><span>in</span></button><button type="button" data-zh="向"><span>ad</span></button><button type="button" data-zh="离"><span>ab</span></button><button type="button" data-zh="之上"><span>super</span></button></div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="feat">
+    <article class="spot rv" style="--d:0s"><span>01</span><b>词序即语法</b><p>位置决定角色</p></article>
+    <article class="spot rv" style="--d:0.07s"><span>02</span><b>一套世界规律</b><p>燃烧 · 冻结 · 磁力 · 重量</p></article>
+    <article class="spot rv" style="--d:0.14s"><span>03</span><b>HD-2D</b><p>三维学院 · 像素角色</p></article>
+    <article class="spot rv" style="--d:0.21000000000000002s"><span>04</span><b>四个咒印槽</b><p>研究 · 命名 · 装备</p></article>
+  </div>
+</section>
+
+<section class="sec think">
+  <header class="sec-h rv"><h2>开发思路</h2></header>
+  <div class="think-body">
+    <article class="chap" style="--i:0">
+      <header><span class="chap-n">01</span><h3>语言就是玩法</h3></header>
+      <blockquote>学会一个词，得到一整族咒语。</blockquote>
+      <p>37 个词，一条句式，解析器按位置标注角色。</p>
+    </article>
+    <article class="chap" style="--i:1">
+      <header><span class="chap-n">02</span><h3>一套规律管所有场合</h3></header>
+      <blockquote>关卡只描述终点。</blockquote>
+      <p>课堂、探索、决斗和对手共用同一套规则。</p>
+    </article>
+    <article class="chap" style="--i:2">
+      <header><span class="chap-n">03</span><h3>从横版到 HD-2D</h3></header>
+      <blockquote>镜头固定，空间才读得准。</blockquote>
+      <p>三维建筑 + 像素角色，固定 55° 正交镜头。</p>
+    </article>
+    <article class="chap" style="--i:3">
+      <header><span class="chap-n">04</span><h3>水带来四个新词</h3></header>
+      <blockquote>新词越少，旧词越值钱。</blockquote>
+      <p>aqua · fluens · rota · funis</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec gal">
+  <div class="gal-track" data-drag data-cursor="拖动">
+    <figure class="rv"><img src="../assets/shots/inc-hero.jpg" alt="魔咒学 · 旧水工库 · 主机房" loading="lazy" draggable="false"><figcaption>旧水工库 · 主机房</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/inc-2.jpg" alt="魔咒学 · 西入口" loading="lazy" draggable="false"><figcaption>西入口</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/inc-3.jpg" alt="魔咒学 · 回廊" loading="lazy" draggable="false"><figcaption>回廊</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/inc-4.jpg" alt="魔咒学 · 南岸" loading="lazy" draggable="false"><figcaption>南岸</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/inc-5.jpg" alt="魔咒学 · 进阶课教室" loading="lazy" draggable="false"><figcaption>进阶课教室</figcaption></figure>
+    <figure class="rv"><img src="../assets/shots/incantatio.jpg" alt="魔咒学 · 标题界面" loading="lazy" draggable="false"><figcaption>标题界面</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec play">
+  <div class="keys rv"><div><kbd>WASD</kbd><span>移动</span></div><div><kbd>左键</kbd><span>施法</span></div><div><kbd>1 – 4</kbd><span>咒印</span></div><div><kbd>Enter</kbd><span>研究</span></div><div><kbd>Tab</kbd><span>魔典</span></div><div><kbd>Q</kbd><span>空手</span></div><div><kbd>E</kbd><span>交互</span></div><div><kbd>Esc</kbd><span>菜单</span></div></div>
+  <div class="get rv"><a class="btn solid mag" href="https://github.com/whitexxian/game-portfolio/releases/download/v1/MoZhouXue-Win64-20261202.zip" download data-cursor="下载"><span>下载</span><em>249.7 MB</em></a><p class="req">Windows 10 / 11 · Vulkan · 解压即玩</p></div>
+</section>
+
+<a class="next t-haunted" href="haunted.html" data-accent="#6fe6e2" data-cursor="下一部" style="--c:#6fe6e2">
+  <img src="../assets/shots/haunted.jpg" alt="" loading="lazy">
+  <span>下一部</span>
+  <strong>闹鬼公寓<em>Haunted Apartment</em></strong>
+</a>
+</main>
+<div class="lb" aria-hidden="true"><button type="button" class="lb-x" aria-label="关闭">×</button><button type="button" class="lb-p" aria-label="上一张">←</button><img alt=""><button type="button" class="lb-n" aria-label="下一张">→</button><p></p></div>
+<footer class="foot">
+  <div class="foot-links rv"><a href="../works/incantatio.html" data-accent="#f4c452">魔咒学</a><a href="../works/haunted.html" data-accent="#6fe6e2">闹鬼公寓</a><a href="../works/dice.html" data-accent="#ffc35c">恶魔的骰局</a><a href="../works/fogcity.html" data-accent="#e6bd72">雾都商店</a><a href="../works/banquet.html" data-accent="#ffb38a">Banquet</a><a href="../works/dungeon.html" data-accent="#ffd27a">地牢拾荒者</a><a href="../works/hot100.html" data-accent="#8fe3b0">Hot 100</a></div>
+  <div class="foot-bot"><span>© 2026</span><a href="https://github.com/whitexxian/" target="_blank" rel="noopener">github.com/whitexxian</a><a href="#top" class="totop">↑</a></div>
+</footer>
+<script src="../assets/site.js?v=20261202c"></script>
+<script src="../assets/scene.js?v=20261202c"></script>
+</body>
+</html>
