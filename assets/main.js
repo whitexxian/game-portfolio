@@ -4,6 +4,11 @@
 // "https://github.com/<用户名>/<仓库>/releases/download/v1/"
 const DOWNLOAD_BASE = "https://github.com/whitexxian/game-portfolio/releases/download/v1/";
 
+const REPOS = {
+  haunted: "haunted-apartment", incantatio: "incantatio", dice: "devils-dice", fogcity: "fog-city-store",
+  banquet: "banquet", dungeon: "dungeon-scavenger", hot100: "hot100-practice",
+};
+
 const PROJECTS = [
   {
     id: "haunted", title: "闹鬼公寓", en: "Haunted Apartment", color: "#53e0e8",
@@ -16,8 +21,8 @@ const PROJECTS = [
   },
   {
     id: "incantatio", title: "魔咒学", en: "Incantatio", color: "#ffcb4f",
-    genre: "俯视角魔法冒险 · 语言解谜", date: "2026-11-27", size: "38.8 MB",
-    file: "Incantatio-Win64-20261127.zip", img: "incantatio.jpg",
+    genre: "俯视角魔法冒险 · 语言解谜", date: "2026-12-02", size: "249.7 MB",
+    file: "MoZhouXue-Win64-20261202.zip", img: "incantatio.jpg", version: "学院版",
     tags: ["Godot 4.7", "魔法语言", "像素冒险"], cats: ["godot", "game"],
     short: "扮演暹罗猫学徒，用一门可学习的魔法语言拼出咒语：词序决定每个词的角色，同一句咒语在不同场景里有新用途。",
     desc: "一款以“可学习的魔法语言”为核心的俯视角冒险。33 个词按词序组成动词、目标、结果与参照，解析器实时标注每个词的角色。课堂、探索与战斗共用同一套世界规律：质量、燃烧蔓延、冻结悬停、磁力吸引。",
@@ -76,7 +81,7 @@ const TIMELINE = [
   { date: "2026.11.10 – 11.18", id: "fogcity", text: "数百件实物与鉴别系统的当铺经营，发布 0.10.0。" },
   { date: "2026.11.16 – 11.17", id: "banquet", text: "哥特教堂章节的动作探索原型与美术管线验证。" },
   { date: "2026.11.20", id: "dice", text: "3D 物理骰子的 Farkle 肉鸽，v2.0。" },
-  { date: "2026.11.23 – 11.27", id: "incantatio", text: "魔法语言解析与统一世界规律，完成俯视角室内实景版。" },
+  { date: "2026.11.23 – 12.02", id: "incantatio", text: "魔法语言解析与统一世界规律，完成学院章节：室内实景版，并于 12.02 发布学院版。" },
   { date: "2026.11.27", id: "haunted", text: "七属性统一规则驱动的涌现式公寓经营。" },
 ];
 
@@ -136,6 +141,7 @@ function openModal(id) {
   $("#m-desc").textContent = p.desc;
   $("#m-points").innerHTML = p.points.map(t => `<li>${t}</li>`).join("");
   $("#m-dl").href = DOWNLOAD_BASE + p.file;
+  $("#m-src").href = `https://github.com/whitexxian/${REPOS[p.id]}`;
   $("#m-meta").textContent = `${p.version ? p.version + " · " : ""}${p.date} · ${p.size} · Windows 64 位`;
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
